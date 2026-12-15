@@ -1,6 +1,6 @@
 cask "tidywise" do
-  version "0.4.1"
-  sha256 "5f37ff06dbcbd237a35c40acd39651a4f6ac5a03fa1c8f25f99733073a087793"
+  version "0.5.0"
+  sha256 "74ef6d6343259a538406685716a7056057b6d4984b9ae4f68632cf79193aca15"
 
   url "https://github.com/floorianmb/tidywise/releases/download/v#{version}/Tidywise.zip"
   name "Tidywise"
